@@ -5,7 +5,7 @@
 # Text Commands
 Prefix: `)`, currently hardcoded
 
-## Spam
+## Copypasta Spam
 Usage: `)command [speed (optional)]`
 All commands can be played at 1.5x speed or 0.75x speed by using `DT` or `HT`
 * 727 (stop posting about 727)
