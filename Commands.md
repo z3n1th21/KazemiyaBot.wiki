@@ -1,7 +1,6 @@
-Prefix: `)`, currently hardcoded
+prefix: `)`
 
-# Commands
-both slash and text command should work
+both slash and text commands should work
 * help - takes you here
 * register - register your osu! user with the bot
 
