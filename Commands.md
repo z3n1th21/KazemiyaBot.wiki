@@ -3,6 +3,7 @@ prefix: `)`
 both slash and text commands should work
 * help - takes you here
 * register - register your osu! user with the bot
+* check-userpage - looks for Discord CDN links in a userpage
 
 coming soon™
 * profile - show osu! user stats
