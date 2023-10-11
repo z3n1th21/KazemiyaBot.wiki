@@ -1,9 +1,15 @@
 prefix: `)`
+both slash and text commands should work :clueless:
 
-both slash and text commands should work
-* help - takes you here
-* register - register your osu! user with the bot
-* check-userpage - looks for Discord CDN links in a userpage
+help - takes you here
+`)help`
+`)help [name-of-command]` will reply with usage for that command
+
+register - register your osu! user with the bot
+`)register [your osu! id/username (use quotes if needed)]`
+
+check-userpage - looks for Discord CDN links in a userpage
+`)check-userpage [your osu! id/username (use quotes if needed)]`
 
 coming soon™
 * profile - show osu! user stats
